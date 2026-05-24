@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO-DO LIST APP</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="todo-app">
+        <h2>To-Do List <img src="todo-icon.png" alt="" /></h2>
+
+        <div class="todo-input">
+          <input type="text" id="add-text" placeholder="Add Your Task" />
+          <button onclick="addTask()">Add</button>
+        </div>
+
+        <p id="msg">No tasks yet</p>
+        <p id="count"></p>
+
+        <ul id="todo-list">
+
+          
+                <!-- <li class="checked">Task 1</li>
+                <li>Task 2</li>
+                <li>Task 3</li>  -->
+        </ul>
+
+        <button onclick="clearAll()">Clear All</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
